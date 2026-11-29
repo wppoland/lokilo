@@ -24,7 +24,7 @@ return [
     'features'   => [
         [
             'en' => ['title' => 'Interactive map', 'desc' => 'An embedded map with pins for every location with a latitude and longitude entered, via [locator_map], built on OpenStreetMap tiles.'],
-            'pl' => ['title' => 'Interaktywna mapa', 'desc' => 'Osadzona mapa z pinezkami dla każdej lokalizacji, oparta na współrzędnych obok przeszukiwalnej listy.'],
+            'pl' => ['title' => 'Interaktywna mapa', 'desc' => 'Osadzona mapa z pinezkami dla każdej lokalizacji z wpisanymi współrzędnymi, przez shortcode [locator_map], na kafelkach OpenStreetMap.'],
         ],
         [
             'en' => ['title' => 'Region grouping', 'desc' => 'Group [lokilo] list entries by a Region (Pro) field, with country fallback for unlabelled stores.'],
