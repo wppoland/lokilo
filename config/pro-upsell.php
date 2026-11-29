@@ -17,10 +17,6 @@ return [
     'sellable'   => true,
     'price_from' => 29,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Interactive map, region grouping and bulk CSV import. Feature-complete PRO.',
-        'pl' => 'Interaktywna mapa, grupowanie po regionach i import zbiorczy z CSV. Kompletna wersja PRO.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Interactive map', 'desc' => 'An embedded map with pins for every location with a latitude and longitude entered, via [locator_map], built on OpenStreetMap tiles.'],
