@@ -125,6 +125,12 @@ Every location is stored on your own server as a `locator_store` post, with its 
 
 Lokilo is fully translatable and ships the `lokilo.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Lokilo stores the store locations an admin enters (name, address, phone, email, hours and coordinates) in your WordPress database, collects nothing from visitors and sends no data off-site; the Get directions link only loads OpenStreetMap when a visitor clicks it.
+
+Full details: [plogins.com/lokilo/privacy/](https://plogins.com/lokilo/privacy/)
+
 == Changelog ==
 
 = 1.3.10 =
