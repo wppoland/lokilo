@@ -4,7 +4,7 @@ Tags: store locator, store finder, dealer locator, location finder, locations
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.3.10
+Stable tag: 1.3.11
 Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -117,7 +117,7 @@ Yes. This plugin is compatible with WordPress Multisite. Network activate it or 
 
 Lokilo does not connect to any external service on its own. It registers no remote API, sends no HTTP request, and loads no third-party script, font, map or tile. Your store data stays on your site; the one exception is the directions link described below, and only when a visitor clicks it.
 
-Every location is stored on your own server as a `locator_store` post, with its address, city, postcode, country, phone, opening hours, email and any latitude/longitude kept in that post's meta. Settings live in the `locator_settings` option. Coordinates are typed in by hand on the location screen - nothing is geocoded against an outside provider. The storefront search filters cards in the visitor's browser, so no request is made while typing, and the plugin sends no email.
+Every location is stored on your own server as a `locator_store` post, with its address, city, postcode, country, phone, opening hours, email and any latitude/longitude kept in that post's meta. Settings live in the `locator_settings` option. Deleting the plugin removes the settings but keeps the `locator_store` posts, because they are content you entered; delete them from the Stores list first if you want them gone. Coordinates are typed in by hand on the location screen - nothing is geocoded against an outside provider. The storefront search filters cards in the visitor's browser, so no request is made while typing, and the plugin sends no email.
 
 **OpenStreetMap directions (link only).** Each store card with an address shows a Get directions link to `https://www.openstreetmap.org/directions`, with the store's address in the link. Nothing is loaded from or sent to OpenStreetMap when the page is shown. Only if a visitor clicks the link does their browser open openstreetmap.org in a new tab, which receives the store address and the usual request data (IP address, browser) under the OpenStreetMap Foundation [terms of use](https://osmfoundation.org/wiki/Terms_of_Use) and [privacy policy](https://osmfoundation.org/wiki/Privacy_Policy).
 
@@ -127,11 +127,14 @@ Lokilo is fully translatable and ships the `lokilo.pot` template. Translations a
 
 == Privacy ==
 
-Lokilo stores the store locations an admin enters (name, address, phone, email, hours and coordinates) in your WordPress database, collects nothing from visitors and sends no data off-site; the Get directions link only loads OpenStreetMap when a visitor clicks it.
+Lokilo stores the store locations an admin enters (name, address, phone, email, hours and coordinates) in your WordPress database, collects nothing from visitors and sends no data off-site; the Get directions link only loads OpenStreetMap when a visitor clicks it. Deleting the plugin keeps the store locations (they are your content); trash them first to remove them.
 
 Full details: [plogins.com/lokilo/privacy/](https://plogins.com/lokilo/privacy/)
 
 == Changelog ==
+
+= 1.3.11 =
+* Fixed: the readme and privacy notes now say that deleting the plugin keeps your store locations (address, phone, email), because you entered them. Delete them first if you want them gone.
 
 = 1.3.10 =
 * Removed an unused field from the PRO notice config that still carried old release wording.
