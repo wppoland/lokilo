@@ -39,6 +39,8 @@ There is no map view and no geolocation of the visitor. Directions are the link 
 
 It does not import in bulk. Locations are added one at a time in wp-admin.
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Lokilo Pro ==
 
 Lokilo Pro is a separate paid plugin that extends Lokilo.
